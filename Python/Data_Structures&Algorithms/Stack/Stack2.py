@@ -7,14 +7,16 @@ class Stack:
     def is_empty(self):
         return not bool(self._items)
     # Check if the stack is empty
+    # Empty stack returns True, otherwise returns False
 
     def push(self, item):
         self._items.insert(0, item)
-    # Add an element to the stack
+    # Add an element to the stack's top
     
     def pop(self):
         return self._items.pop(0)
     # Remove the top element of the stack
+    # Returns the removed element
     
     def peek(self):
         return self._items[0]

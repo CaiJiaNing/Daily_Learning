@@ -12,12 +12,14 @@ class Stack:
 
     def push(self, item):
         self._items.append(item)
-    # Add an element to the stack
+    # Add an element to the stack's top
+
 
     def pop(self):
         return self._items.pop()
     # Remove the top element of the stack
-
+    # Returns the removed element
+    
     def peek(self):
         return self._items[-1]
     # Get the top element of the stack
