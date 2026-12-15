@@ -29,3 +29,6 @@ venv/
 env/
 .venv/
 .Rproj.user
+
+
+logs/
